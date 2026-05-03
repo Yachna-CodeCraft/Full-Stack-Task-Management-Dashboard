@@ -1,4 +1,4 @@
-# ✦ TaskFlow — Simple Single-Page Task Manager
+# ✦ Full-Stack Task Management Dashboard
 
 A beginner-friendly full-stack project with **React**, **FastAPI**, and **MongoDB**.
 Everything fits in **one centered card** — no sidebar, no routing, no extra pages.
@@ -8,7 +8,7 @@ Everything fits in **one centered card** — no sidebar, no routing, no extra pa
 ## 📁 Structure
 
 ```
-taskflow-simple/
+Full-Stack Task Management Dashboard/
 ├── backend/
 │   ├── main.py              # FastAPI entry point + CORS
 │   ├── database.py          # MongoDB connection
